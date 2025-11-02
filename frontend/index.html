@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AKSI Milana — Demo</title>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <header>
+    <h1>AKSI Milana — Demo</h1>
+    <nav>
+      <button id="nav-status">Статус</button>
+      <button id="nav-demo">Демо</button>
+    </nav>
+  </header>
+  <main>
+    <section class="auth">
+      <h2>Авторизация</h2>
+      <label>Пароль администратора
+        <input id="admin-password" type="password" placeholder="введите пароль..."/>
+      </label>
+      <button id="btn-login">Войти и получить токен</button>
+      <div id="login-result" class="muted"></div>
+    </section>
+    <section class="process">
+      <h2>Обработка данных</h2>
+      <label>Введите данные
+        <textarea id="payload" rows="5" placeholder="{\"text\":\"Пример\"}"></textarea>
+      </label>
+      <button id="btn-process">Отправить</button>
+      <pre id="process-result"></pre>
+    </section>
+    <section class="table">
+      <h2>Результаты</h2>
+      <table>
+        <thead><tr><th>#</th><th>Поле</th><th>Значение</th></tr></thead>
+        <tbody id="results-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <footer><span>⚠ Proprietary Project — All Rights Reserved © 2025 Alfiia Bashirova (AKSI Project)</span></footer>
+  <script src="./config.js"></script>
+  <script src="./App.js"></script>
+</body>
+</html>

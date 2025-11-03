@@ -1,0 +1,16 @@
+name: Mark stale
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 14
+          days-before-close: 7
+          stale-issue-message: 'Нет активности 14 дней'
+          stale-pr-message: 'Нет активности 14 дней'

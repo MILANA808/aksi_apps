@@ -1,1 +1,0 @@
-document.getElementById('app').innerHTML = '<h1>AKSI Apps</h1><p>Frontend is up.</p>'
